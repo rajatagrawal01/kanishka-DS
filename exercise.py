@@ -30,8 +30,31 @@
 #     if(i%3==0 and i%5==0):
 #         print(i)
 
-for row in range(1,6):
-    x=""
-    for column in range(1,row+1):
-        x=x+"*"
-    print(x)
+# for row in range(1,6):
+#     x=""
+#     for column in range(1,row+1):
+#         x=x+"*"
+#     print(x)
+
+nums2=[34,34,0,456,457,47,0,47,3,0,5700,58,345,0,45,235,234,234,234,234]
+# ========================================================================
+# duplicate=[]
+# for i in range(len(nums2)):
+#     for j in range(i+1,len(nums2)):
+#         if(nums2[i]==nums2[j]):
+#             already_added=False
+#             for d in duplicate:
+#                 if d == nums2[i]:
+#                     already_added = True
+#                     break
+
+#             if not already_added:
+#                 duplicate += [nums2[i]]
+
+# print(duplicate)
+# ========================================================================
+highest=0
+for i in range(len(nums2)):
+    if(nums2[i]>highest):
+        highest=nums2[i]
+print(highest)
