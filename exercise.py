@@ -58,3 +58,7 @@ for i in range(len(nums2)):
     if(nums2[i]>highest):
         highest=nums2[i]
 print(highest)
+
+lst=['Apple','Banana','Kiwi']
+for fruits in lst:
+    print(fruits)
