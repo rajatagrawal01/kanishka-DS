@@ -36,4 +36,3 @@ nums2=[34,456,457,47,3,34,57,58,345,456,345,235,234,234]
 for i in range(len(nums2)):
     if(nums2[i]%2 == 0):
         print("even number",nums2[i])
-    
