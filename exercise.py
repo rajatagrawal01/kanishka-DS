@@ -53,12 +53,27 @@ nums2=[34,34,0,456,457,47,0,47,3,0,5700,58,345,0,45,235,234,234,234,234]
 
 # print(duplicate)
 # ========================================================================
-highest=0
-for i in range(len(nums2)):
-    if(nums2[i]>highest):
-        highest=nums2[i]
-print(highest)
+# highest=0
+# for i in range(len(nums2)):
+#     if(nums2[i]>highest):
+#         highest=nums2[i]
+# print(highest)
 
-lst=['Apple','Banana','Kiwi']
-for fruits in lst:
-    print(fruits)
+# lst=['Apple','Banana','Kiwi']
+# for fruits in lst:
+#     print(fruits)
+
+# Prime Number=============================================================
+
+num=int(input("enter the number:"))
+if(num<0):
+     print("negative numbers are not a prime number")
+elif(num == 1):
+    print("neither prime nor composite number ")
+else:
+    for i in range(2,num):
+        if(num%i==0):
+            print("Not prime")
+            break
+    else:
+        print("Prime")

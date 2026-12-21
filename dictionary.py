@@ -51,3 +51,23 @@ dictionary["mob"]=9875852444
 
 # Printing items
 # print(dictionary.items())
+
+print("Before Operation: ",dictionary)
+keyss=["name","city","mob"]
+values=[]
+for key in keyss:
+    values.append(dictionary[key])
+    # print(dictionary[key])
+
+print(values)
+
+
+if(n%2!=0):
+    print("Weird")
+else:
+    if(n>=2 and n<=5):
+        print("Not Weird")
+    elif(n>=6 and n<=20):
+        print("Weird")
+    elif(n>20):
+        print("Not Weird")
