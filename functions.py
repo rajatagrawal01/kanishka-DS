@@ -18,6 +18,7 @@
 # def summation(a,b):
 #     return (a+b)
 
+
 # print(summation(23,37))
 
 # No Argument functions=====================================================
@@ -79,3 +80,34 @@
 
 # print(glbl)
 # print(local)
+
+# Recursive functions===================================================
+# def numbers(start):
+#     if start>5: # Base condition
+#         return
+#     print(start)
+#     numbers(start+1) #Recursive call
+    
+# numbers(1)
+
+# def fun(n):
+#     if n==0:
+#         return
+#     print(n)
+#     fun(n-1)
+#     print(n)
+# fun(3)
+
+# def calc_factorial(n):
+#     if n == 1 or n == 0:
+#         return 1
+#     return n * calc_factorial(n-1)
+# print(calc_factorial(6))
+
+# def calc_sum(n):
+#     if( n == 0):
+#         return 0
+#     return n + calc_sum(n-1)
+# print(calc_sum(5))
+    
+
